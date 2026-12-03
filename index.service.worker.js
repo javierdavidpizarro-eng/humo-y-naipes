@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796262485|4477548';
+const CACHE_VERSION = '1796262638|4487931';
 /** @type {string} */
 const CACHE_PREFIX = 'Humo y Naipes-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
